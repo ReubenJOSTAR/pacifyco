@@ -37,8 +37,12 @@ LICENSE          — MIT, copyright ReubenJOSTAR
 
 ## Business facts (for copy/content changes)
 
-- Pricing: from ₹199/hour/child + a platform fee.
-- Contact: phone `+91 88488 73841`, email `query.pacifyco@gmail.com`.
+- Pricing: three plans, picked per booking, paid by the hour (no packs, no minimum hours):
+  - **Pause ₹499/hr** — verified sitter, video call before first booking, one child only.
+  - **Unwind ₹699/hr** — adds picking your sitter from profiles and out-and-about sitting; extra child at an extra charge.
+  - **Recharge ₹899/hr** — adds help with bath time; extra children free.
+- Policies: children aged 1.5+ (18 months), cancel at least 3 hours ahead, sitters verified by 7 checks (govt ID, university/work ID, reference, police, psychologist screening, health self-declaration, signed terms).
+- Contact: phone `+91 88488 73841`, email shown on the site `query@pacifyco.in` (EmailJS still notifies `query.pacifyco@gmail.com`).
 - Waitlist form submits via **EmailJS** (service `service_4ghi7v6`, template `template_hx12jan`, notify email `query.pacifyco@gmail.com`), configured inline in `index.html`'s script block. The EmailJS public key is embedded in the page — this is normal for EmailJS's client-side SDK (it's designed to be public), not a leaked secret.
 
 ## Blog posts

@@ -197,7 +197,7 @@ section{padding:80px 0}
 .vn{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--peach)}
 .vitem h3{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-top:2px}
 .vitem p{font-size:15.5px;color:rgba(255,251,247,.8);margin-top:4px}
-.gtk-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+.gtk-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
 .contact{background:var(--blush);border-radius:36px;padding:clamp(28px,3.6vw,46px);text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
 .contact p{color:var(--ink-2);font-size:17px}
 .contact-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:10px}
@@ -287,6 +287,7 @@ section{padding:80px 0}
 .rulebook{list-style:none;margin:36px 0 0;padding:10px 34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-radius:32px;background:rgba(255,251,247,.05);border:1px solid rgba(253,199,172,.16)}
 .rb-row{display:flex;gap:16px;align-items:flex-start;padding:22px 0;border-bottom:1px solid rgba(253,199,172,.14)}
 .rb-row:nth-last-child(1){border-bottom:0}
+@media (min-width:861px){.rb-row:nth-last-child(2):nth-child(odd){border-bottom:0}}
 .rb-row:nth-child(7){grid-column:1 / -1}
 .rb-ic{width:46px;height:46px;border-radius:14px;background:var(--coral);color:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
 .rb-row:nth-child(even) .rb-ic{background:var(--peach)}
@@ -348,10 +349,10 @@ section{padding:80px 0}
 <header class="hero pg" style="background: var(--cream)">
 <div class="wrap hero-grid fade">
 <div>
-<div class="eyebrow">You are a Pacifyco sitter</div>
+<div class="eyebrow">Become a Pacifyco sitter</div>
 <h1 class="hero-h">If you love spending time with toddlers in your free time, <span>we’d love to talk to you.</span></h1>
 <p class="lead" style="max-width: 560px">We are a platform that connects young adults who love to babysit with parents looking for a warm and friendly buddy for their little ones.</p>
-<p class="lead" style="max-width: 560px; margin-top: 14px; color: var(--ink); font-weight: 500">Please be assured that this platform is built around your safety as much as theirs.</p>
+<p class="lead" style="max-width: 560px; margin-top: 14px; color: var(--ink); font-weight: 500">Pacifyco is built around your safety as much as theirs.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px">
 <a class="btn btn-co" href="#apply">Apply to be a sitter <svg class="ic" viewBox="0 0 24 24" style="width: 18px; height: 18px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
@@ -445,12 +446,11 @@ section{padding:80px 0}
 </div>
 <ol class="rulebook">
 <li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5"/><circle cx="12" cy="13.5" r="1.8"/></svg></span><div><h3><span class="rb-n">01</span>A woman of the house is present</h3><p>For at-home sessions, an adult woman of the household stays home throughout.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10.5l5-3v9l-5-3"/></svg></span><div><h3><span class="rb-n">02</span>Video call before every first booking</h3><p>You always see who you’re meeting before you go.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-5h6v5"/></svg></span><div><h3><span class="rb-n">03</span>Public places for outings</h3><p>Malls, cafés and other public spaces, only where you feel comfortable.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="6" r="2.6"/><path d="M8 21v-5l-2-3.5L9 10h6l3 2.5-2 3.5v5"/></svg></span><div><h3><span class="rb-n">04</span>Children aged 2 and up</h3><p>You care only for the number of children agreed in the booking.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><h3><span class="rb-n">05</span>We’re a call away</h3><p>If anything feels off, you can end the session and call us. We’ll take it from there.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3><span class="rb-n">06</span>Your details stay private</h3><p>Your number and address are shared only after a booking is confirmed.</p></div></li>
-<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg></span><div><h3><span class="rb-n">07</span>You’re there to play and care</h3><p>No housework, cooking, driving or giving medicine. Just the little ones.</p></div></li>
+<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-5h6v5"/></svg></span><div><h3><span class="rb-n">02</span>Public places for outings</h3><p>Malls, cafés and other public spaces, only where you feel comfortable.</p></div></li>
+<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="6" r="2.6"/><path d="M8 21v-5l-2-3.5L9 10h6l3 2.5-2 3.5v5"/></svg></span><div><h3><span class="rb-n">03</span>Children aged 1.5 and up</h3><p>You care only for the number of children agreed in the booking.</p></div></li>
+<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><h3><span class="rb-n">04</span>We’re a call away</h3><p>If anything feels off, you can end the session and call us. We’ll take it from there.</p></div></li>
+<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3><span class="rb-n">05</span>Your details stay private</h3><p>Your number and address are shared only after a booking is confirmed.</p></div></li>
+<li class="rb-row reveal"><span class="rb-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg></span><div><h3><span class="rb-n">06</span>You’re there to play and care</h3><p>No housework, cooking, driving or giving medicine. Just the little ones.</p></div></li>
 </ol>
 </div>
 </section>
@@ -483,8 +483,7 @@ section{padding:80px 0}
 <div class="gtk-grid">
 <div class="gtk reveal"><div class="gi"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/></svg></div><div><h3>18 and above</h3><p>Students, young professionals and anyone who loves little ones.</p></div></div>
 <div class="gtk reveal"><div class="gi"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></div><div><h3>Bangalore only, for now</h3><p>We’re starting in Bangalore and growing area by area.</p></div></div>
-<div class="gtk reveal"><div class="gi"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg></div><div><h3>Paid per hour, per child</h3><p>Your pay will be ₹150 per hour per child, paid directly to you.</p></div></div>
-<div class="gtk reveal"><div class="gi"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><div><h3>Cancellations</h3><p>If you need to cancel, you must inform the family at least 8 hours ahead.</p></div></div>
+<div class="gtk reveal"><div class="gi"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><div><h3>Cancellations</h3><p>If you need to cancel, please let the family know at least 8 hours ahead.</p></div></div>
 </div>
 </div>
 </section>
@@ -497,7 +496,7 @@ section{padding:80px 0}
 <p>Call us or write to us. We’re happy to talk.</p>
 <div class="contact-pills">
 <a class="pill" href="tel:+918848873841"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+91 88488 73841</a>
-<a class="pill pill-ln" href="mailto:query.pacifyco@gmail.com"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>query.pacifyco@gmail.com</a>
+<a class="pill pill-ln" href="mailto:query@pacifyco.in"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>query@pacifyco.in</a>
 </div>
 </div>
 </div>
