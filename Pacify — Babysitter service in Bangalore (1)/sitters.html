@@ -517,6 +517,7 @@ section{padding:80px 0}
 <div class="fgrid">
 <label class="lbl">Your name<input class="in" name="name" type="text" required placeholder="Riya Thomas" autocomplete="name"></label>
 <label class="lbl">Phone<input class="in" name="phone" type="tel" required placeholder="+91 98xxx xxxxx" autocomplete="tel"></label>
+<label class="lbl" style="grid-column: 1 / -1">Email<input class="in" name="email" type="email" required placeholder="riya@example.com" autocomplete="email"></label>
 <label class="lbl" style="grid-column: 1 / -1">Area &amp; city<input class="in" name="city" type="text" required placeholder="Koramangala, Bengaluru"></label>
 </div>
 <label class="check"><input type="checkbox" required>I confirm I am 18 years or older.</label>
@@ -590,6 +591,7 @@ section{padding:80px 0}
     var data = new FormData(form);
     var name = String(data.get('name') || '').trim();
     var phone = String(data.get('phone') || '').trim();
+    var email = String(data.get('email') || '').trim();
     var city = String(data.get('city') || '').trim();
     var first = name.split(' ')[0];
 
@@ -607,6 +609,7 @@ section{padding:80px 0}
       role: 'Babysitter',
       name: name,
       phone: phone,
+      email: email,
       city: city,
       to_email: WAITLIST_NOTIFY_EMAIL
     }).then(function(){
