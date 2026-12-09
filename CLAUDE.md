@@ -38,6 +38,7 @@ LICENSE          — MIT, copyright ReubenJOSTAR
 
 - `sitters.html` is fully wired: home page nav, mobile menu, footer and the hero "Register as a Sitter" button all link to `/sitters` (there is no sitter-mode waitlist any more).
 - Every page's footer links to About, Services, Pricing, FAQ, Sitters, Blog, A'mommy'mous, Register as a Parent and Privacy. The footer markup is duplicated per page, so **a new page/link must be added to each footer by hand** (`index.html`, `blog.html`, `privacy.html`, `sitters.html`, `amommymus.html`, every `blog/*.html`).
+- Every navbar (desktop links on all pages, plus `index.html`'s mobile menu) ends with an "A'mommy'mous" link styled inline in orange (`color: #E5533E; font-weight: 600`) to make it stand out. Navbars are duplicated per page too.
 - `amommymus.html` has its own copy of the navbar/footer with namespaced classes (`.pfn-*`, `.pff-*`) because the page already uses `.foot` and `.copy`; it also has fixed colours so it matches the other pages when the page itself is in dark mode.
 - Untracked drafts in the site folder (`*.docx` blog drafts, `pricing.jpeg`) are intentionally left uncommitted.
 
