@@ -29,6 +29,36 @@ button{font-family:inherit}
 </head>
 <body>
 
+<!-- SITE NAV (shared look with sitters.html / blog.html) -->
+<style>
+.pfn{position:sticky;top:14px;z-index:60;padding:0 20px;margin-top:14px;font-family:Poppins,sans-serif}
+.pfn-bar{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding:10px 10px 10px 26px;border-radius:999px;background:rgba(255,251,247,.88);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 10px 40px -20px rgba(45,34,29,.35)}
+.pfn-bar>:first-child{justify-self:start;display:flex;align-items:center}
+.pfn-bar>:last-child{justify-self:end}
+.pfn-links{display:flex;gap:30px;font-size:14px;font-weight:500}
+.pfn-links a{color:#2D221D;text-decoration:none}
+.pfn-links a:hover,.pfn-links a[aria-current]{color:#C2412F}
+.pfn-cta{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:#F5695A;color:#2D221D;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.pfn-cta:hover{transform:translateY(-2px);box-shadow:0 14px 32px -12px rgba(245,105,90,.85)}
+.pfn-cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:960px){.pfn-links{display:none}.pfn-bar{grid-template-columns:1fr auto}}
+@media (max-width:420px){.pfn{padding:0 12px}.pfn-bar{padding-left:18px}.pfn-cta{padding:0 16px;font-size:14px}}
+</style>
+<nav class="pfn" aria-label="Main">
+<div class="pfn-bar">
+<a href="/" aria-label="Pacifyco home"><img src="assets/ebe27d43d53f62f5f4653314c0182190.png" alt="Pacifyco" style="height: 30px; width: auto; display: block"></a>
+<div class="pfn-links">
+<a href="/#services">Services</a>
+<a href="/#pricing">Pricing</a>
+<a href="/#faq">FAQ</a>
+<a href="/sitters">Sitters</a>
+<a href="/blog">Blog</a>
+<a href="/amommymus" aria-current="page">A’mommy’mous</a>
+</div>
+<a class="pfn-cta" href="/#waitlist">Register as a Parent <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</nav>
+
 <style>
 .doodles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .doodles svg{position:absolute;opacity:.9;animation:drift 9s ease-in-out infinite alternate}
@@ -269,6 +299,49 @@ box-shadow:0 8px 24px rgba(45,34,29,.08);transition:box-shadow .2s var(--ease),t
 </section>
 <p class="foot">A Pacifyco campaign. We never publish names, places or anything that could identify you.</p>
 </div>
+
+<!-- SITE FOOTER (shared look with sitters.html / blog.html) -->
+<style>
+.pff{position:relative;z-index:1;background:#2D221D;color:#FFFBF7;padding:56px 0 32px;font-family:Poppins,sans-serif;border-radius:40px 40px 0 0}
+.pff-in{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+.pff-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:center}
+.pff-links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px;font-weight:500}
+.pff-links a{color:#FFFBF7;text-decoration:none}
+.pff-links a:hover,.pff-links a[aria-current]{color:#FDC7AC}
+.pff-contact{display:flex;flex-wrap:wrap;gap:10px}
+.pff-pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,251,247,.08);color:#FFFBF7;font-size:14px;text-decoration:none}
+.pff-pill:hover{background:rgba(255,251,247,.16)}
+.pff-pill svg,.pff-ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pff-copy{margin-top:34px;padding-top:20px;border-top:1px solid rgba(253,199,172,.2);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:rgba(255,251,247,.65)}
+.pff-copy a{color:inherit}
+.pff-ig{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;background:#F5695A;color:#2D221D}
+.pff-ig svg{width:22px;height:22px}
+@media (max-width:860px){.pff{border-radius:28px 28px 0 0}}
+</style>
+<footer class="pff">
+<div class="pff-in">
+<div class="pff-row">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img src="assets/15d064d77b947b9ba752a0df711f2007.png" alt="Pacifyco" style="width: 150px; height: auto; display: block">
+<div class="pff-links">
+<a href="/#about">About</a>
+<a href="/#services">Services</a>
+<a href="/#pricing">Pricing</a>
+<a href="/#faq">FAQ</a>
+<a href="/sitters">Sitters</a>
+<a href="/blog">Blog</a>
+<a href="/amommymus" aria-current="page">A’mommy’mous</a>
+<a href="/#waitlist">Register as a Parent</a>
+</div>
+</div>
+<div class="pff-contact">
+<a class="pff-pill" href="tel:+918848873841"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+91 88488 73841</a>
+<a class="pff-pill" href="mailto:query@pacifyco.in"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>query@pacifyco.in</a>
+</div>
+</div>
+<div class="pff-copy"><span>© 2026 Pacifyco · Bengaluru · <a href="/privacy">Privacy Policy</a></span><a class="pff-ig" href="https://www.instagram.com/pacifyco.in?xtok=bmVjNHplem5iNGp6" target="_blank" rel="noopener noreferrer" aria-label="Pacifyco on Instagram" title="Follow us on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg></a></div>
+</div>
+</footer>
 
 <script>
 {
